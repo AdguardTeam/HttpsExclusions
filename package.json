@@ -10,7 +10,7 @@
     "build": "node index.js",
     "sort:check": "node scripts/sort-exclusions.mjs --check",
     "sort:apply": "node scripts/sort-exclusions.mjs --apply",
-    "test": "node --test scripts",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
     "prepare": "node .husky/install.js"
   },
   "devDependencies": {
