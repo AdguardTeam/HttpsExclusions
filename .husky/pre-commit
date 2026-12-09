@@ -1,0 +1,1 @@
+node scripts/sort-exclusions.mjs --check --staged || exit 1
