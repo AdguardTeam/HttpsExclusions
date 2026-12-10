@@ -632,6 +632,7 @@ coventrybuildingsociety.co.uk
 cp.bluesnap.com
 credicard.com.br
 credit-agricole.fr
+credit-agricole.ua
 credit-suisse.com
 credit365.ua
 creditbank.com
@@ -1938,7 +1939,6 @@ online.citadele.lv
 online.citi.com
 online.citi.eu
 online.cosmosbank.in
-online.credit-agricole.ua
 online.cutx.org
 online.demirbank.kg
 online.dfcc.lk
