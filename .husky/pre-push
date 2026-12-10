@@ -1,0 +1,9 @@
+zero="0000000000000000000000000000000000000000"
+
+while read -r local_ref local_sha remote_ref remote_sha; do
+    if [ "$local_sha" = "$zero" ]; then
+        continue
+    fi
+
+    node scripts/sort-exclusions.mjs --check --rev "$local_sha" || exit 1
+done

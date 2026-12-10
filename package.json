@@ -5,5 +5,15 @@
   "main": "index.js",
   "repository": "git@github.com:AdguardTeam/HttpsExclusions.git",
   "author": "AdGuard",
-  "license": "MIT"
+  "license": "MIT",
+  "scripts": {
+    "build": "node index.js",
+    "sort:check": "node scripts/sort-exclusions.mjs --check",
+    "sort:apply": "node scripts/sort-exclusions.mjs --apply",
+    "test": "node --test \"scripts/**/*.test.mjs\"",
+    "prepare": "node .husky/install.js"
+  },
+  "devDependencies": {
+    "husky": "^9.1.7"
+  }
 }

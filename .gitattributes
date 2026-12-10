@@ -1,0 +1,4 @@
+*.mjs text eol=lf
+.husky/* text eol=lf
+exclusions/*.txt text eol=lf
+yarn.lock text eol=lf
