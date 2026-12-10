@@ -447,6 +447,7 @@ bpostbank.be
 bpostbanque.be
 bps-sberbank.by
 bradesco.com.br
+brandnewday.nl
 brde.com.br
 brdoffice.ro
 bremischevb.de
@@ -700,6 +701,7 @@ dbs.com.tw
 dcard.docomo.ne.jp
 dcu-online.org
 dcu.org
+degiro.nl
 degussa-bank.de
 deine-volksbank.de
 delsuronline.com.ve
@@ -1504,6 +1506,7 @@ kkb.ru
 klarna.com
 klik.poba.hr
 klikbca.com
+knab.nl
 kokobank.com
 konet.kovanica.hr
 kontist.com
